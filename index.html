@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techfest 2025 - IIT Bombay | Asia's Largest Science & Technology Festival</title>
+    <meta name="description" content="Join Asia's Largest Science & Technology Festival at IIT Bombay. Experience cutting-edge innovations, robotics competitions, and tech exhibitions Dec 2025">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+</head>
+<body>
+    <main class="hero-section">
+        <!-- Animated background elements -->
+        <div class="bg-animation">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+            <div class="floating-shape shape-4"></div>
+            <div class="floating-shape shape-5"></div>
+        </div>
+        
+        <!-- Particle effect overlay -->
+        <div class="particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        
+        <!-- Main content container -->
+        <div class="container">
+            <!-- Navigation -->
+            <nav class="nav">
+                <div class="logo">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">Techfest</span>
+                    <span class="logo-subtitle">IIT Bombay</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#" class="nav-link">Events</a>
+                    <a href="#" class="nav-link">Competitions</a>
+                    <a href="#" class="nav-link">Register</a>
+                    <a href="#" class="nav-link">Schedule</a>
+                </div>
+            </nav>
+            
+            <!-- Hero content -->
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="badge">
+                        <i class="fas fa-cogs"></i>
+                        <span>29th Edition • Dec 2025</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        <span class="title-line">Asia's Largest</span>
+                        <span class="title-line gradient-text">Science & Tech</span>
+                        <span class="title-line">Festival</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle">
+                        Experience cutting-edge innovations, world-class robotics competitions, 
+                        and breakthrough technologies at IIT Bombay's prestigious Techfest. 
+                        Join 1.8 lakh+ participants from across the globe.
+                    </p>
+                    
+                    <div class="cta-buttons">
+                        <button class="btn btn-primary">
+                            <span>Register Now</span>
+                            <i class="fas fa-ticket-alt"></i>
+                        </button>
+                        <button class="btn btn-secondary">
+                            <i class="fas fa-calendar"></i>
+                            <span>View Schedule</span>
+                        </button>
+                    </div>
+                    
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-number">1.8L+</div>
+                            <div class="stat-label">Participants</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">35+</div>
+                            <div class="stat-label">Competitions</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Countries</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Animated centerpiece -->
+                <div class="hero-visual">
+                    <div class="main-orb">
+                        <div class="orb-core"></div>
+                        <div class="orb-ring ring-1"></div>
+                        <div class="orb-ring ring-2"></div>
+                        <div class="orb-ring ring-3"></div>
+                        
+                        <!-- Orbiting elements -->
+                        <div class="orbit-container orbit-1">
+                            <div class="orbit-element">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                        </div>
+                        <div class="orbit-container orbit-2">
+                            <div class="orbit-element">
+                                <i class="fas fa-microchip"></i>
+                            </div>
+                        </div>
+                        <div class="orbit-container orbit-3">
+                            <div class="orbit-element">
+                                <i class="fas fa-satellite-dish"></i>
+                            </div>
+                        </div>
+                        <div class="orbit-container orbit-4">
+                            <div class="orbit-element">
+                                <i class="fas fa-dna"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Connection lines -->
+                    <div class="connection-lines">
+                        <div class="line line-1"></div>
+                        <div class="line line-2"></div>
+                        <div class="line line-3"></div>
+                        <div class="line line-4"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Scroll indicator -->
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll to explore</span>
+            </div>
+        </div>
+        
+        <!-- Gradient overlay -->
+        <div class="gradient-overlay"></div>
+    </main>
+
+    <script>
+        // Professional animations with Anime.js
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Anime.js loaded:', typeof anime !== 'undefined');
+            console.log('Starting animations...');
+            
+            // Professional entrance sequence
+            const tl = anime.timeline({
+                easing: 'easeOutExpo',
+                duration: 750
+            });
+            
+            // Navbar dramatic slide-in
+            tl.add({
+                targets: '.nav',
+                translateY: [-100, 0],
+                opacity: [0, 1],
+                duration: 1000,
+                easing: 'easeOutBack',
+                delay: 300
+            })
+            // Logo scale bounce
+            .add({
+                targets: '.logo',
+                scale: [0, 1.1, 1],
+                opacity: [0, 1],
+                duration: 800,
+                easing: 'easeOutElastic(1, .6)',
+            }, '-=700')
+            // Nav links staggered entrance
+            .add({
+                targets: '.nav-link',
+                translateX: [50, 0],
+                opacity: [0, 1],
+                duration: 600,
+                delay: anime.stagger(100),
+                easing: 'easeOutCubic'
+            }, '-=500');
+
+            // Hero content dramatic entrance
+            tl.add({
+                targets: '.hero-content',
+                translateX: [-100, 0],
+                opacity: [0, 1],
+                duration: 1200,
+                easing: 'easeOutExpo'
+            }, '-=800')
+            // Badge with glow effect
+            .add({
+                targets: '.badge',
+                scale: [0, 1.1, 1],
+                opacity: [0, 1],
+                duration: 700,
+                easing: 'easeOutBack'
+            }, '-=800')
+            // Title lines cascade effect
+            .add({
+                targets: '.title-line',
+                translateY: [100, 0],
+                rotateX: [90, 0],
+                opacity: [0, 1],
+                duration: 1000,
+                delay: anime.stagger(200),
+                easing: 'easeOutExpo'
+            }, '-=600')
+            // Subtitle smooth slide
+            .add({
+                targets: '.hero-subtitle',
+                translateY: [50, 0],
+                opacity: [0, 1],
+                duration: 800,
+                easing: 'easeOutCubic'
+            }, '-=400')
+            // CTA buttons with bounce
+            .add({
+                targets: '.btn',
+                scale: [0, 1.05, 1],
+                translateY: [30, 0],
+                opacity: [0, 1],
+                duration: 600,
+                delay: anime.stagger(150),
+                easing: 'easeOutBack'
+            }, '-=300')
+            // Stats reveal
+            .add({
+                targets: '.stat-item',
+                translateY: [40, 0],
+                opacity: [0, 1],
+                duration: 700,
+                delay: anime.stagger(100),
+                easing: 'easeOutCubic'
+            }, '-=200')
+            // Orb spectacular entrance
+            .add({
+                targets: '.main-orb',
+                scale: [0, 1.2, 1],
+                rotate: [180, 0],
+                opacity: [0, 1],
+                duration: 1500,
+                easing: 'easeOutElastic(1, .6)'
+            }, '-=1000')
+            // Scroll indicator
+            .add({
+                targets: '.scroll-indicator',
+                translateY: [30, 0],
+                opacity: [0, 1],
+                duration: 600,
+                easing: 'easeOutCubic'
+            }, '-=500');
+
+            // Professional button interactions
+            const buttons = document.querySelectorAll('.btn');
+            buttons.forEach(btn => {
+                btn.addEventListener('mouseenter', function() {
+                    anime({
+                        targets: this,
+                        scale: 1.08,
+                        rotateZ: 2,
+                        duration: 300,
+                        easing: 'easeOutBack'
+                    });
+                });
+
+                btn.addEventListener('mouseleave', function() {
+                    anime({
+                        targets: this,
+                        scale: 1,
+                        rotateZ: 0,
+                        duration: 300,
+                        easing: 'easeOutBack'
+                    });
+                });
+
+                // Ripple effect on click
+                btn.addEventListener('click', function(e) {
+                    const ripple = document.createElement('span');
+                    ripple.classList.add('ripple');
+                    this.appendChild(ripple);
+                    
+                    anime({
+                        targets: ripple,
+                        scale: [0, 4],
+                        opacity: [0.6, 0],
+                        duration: 600,
+                        easing: 'easeOutExpo',
+                        complete: () => ripple.remove()
+                    });
+                });
+            });
+
+            // Pulsing glow for primary CTA
+            anime({
+                targets: '.btn-primary',
+                boxShadow: [
+                    '0 5px 20px rgba(255, 107, 53, 0.4)',
+                    '0 8px 30px rgba(255, 107, 53, 0.6)',
+                    '0 5px 20px rgba(255, 107, 53, 0.4)'
+                ],
+                duration: 2500,
+                easing: 'easeInOutSine',
+                loop: true
+            });
+
+            // Advanced scroll-triggered animations
+            const observerOptions = {
+                threshold: 0.2,
+                rootMargin: '0px 0px -100px 0px'
+            };
+
+            const scrollObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting && !entry.target.dataset.animated) {
+                        const target = entry.target;
+                        entry.target.dataset.animated = 'true';
+                        
+                        if (target.classList.contains('stat-number')) {
+                            // Counter animation with particle burst
+                            const finalValue = target.textContent;
+                            const numericValue = parseInt(finalValue.replace(/[^\d.]/g, ''));
+                            
+                            anime({
+                                targets: target,
+                                innerHTML: [0, numericValue],
+                                duration: 2000,
+                                easing: 'easeOutExpo',
+                                round: finalValue.includes('.') ? 10 : 1,
+                                update: function(anim) {
+                                    const currentValue = Math.round(anim.animatables[0].target.innerHTML * 10) / 10;
+                                    if (finalValue.includes('L+')) {
+                                        target.innerHTML = currentValue + 'L+';
+                                    } else if (finalValue.includes('+')) {
+                                        target.innerHTML = currentValue + '+';
+                                    } else {
+                                        target.innerHTML = currentValue;
+                                    }
+                                }
+                            });
+                            
+                            // Particle burst effect on counter completion
+                            setTimeout(() => {
+                                for (let j = 0; j < 8; j++) {
+                                    const particle = document.createElement('div');
+                                    particle.style.cssText = `
+                                        position: absolute;
+                                        width: 4px;
+                                        height: 4px;
+                                        background: #00d4ff;
+                                        border-radius: 50%;
+                                        pointer-events: none;
+                                        z-index: 1000;
+                                    `;
+                                    target.appendChild(particle);
+                                    
+                                    anime({
+                                        targets: particle,
+                                        translateX: anime.random(-30, 30),
+                                        translateY: anime.random(-30, 30),
+                                        scale: [1, 0],
+                                        opacity: [1, 0],
+                                        duration: 800,
+                                        easing: 'easeOutExpo',
+                                        complete: () => particle.remove()
+                                    });
+                                }
+                            }, 1800);
+                        }
+                        
+                        // Fade-in animation for other elements
+                        if (target.classList.contains('scroll-trigger')) {
+                            anime({
+                                targets: target,
+                                translateY: [50, 0],
+                                opacity: [0, 1],
+                                duration: 800,
+                                easing: 'easeOutCubic'
+                            });
+                        }
+                    }
+                });
+            }, observerOptions);
+
+            // Observe stat numbers for scroll-triggered counting
+            document.querySelectorAll('.stat-number').forEach(stat => {
+                scrollObserver.observe(stat);
+            });
+
+            // Floating shapes enhanced animation
+            anime({
+                targets: '.floating-shape',
+                translateY: function() {
+                    return anime.random(-20, 20);
+                },
+                translateX: function() {
+                    return anime.random(-10, 10);
+                },
+                rotate: function() {
+                    return anime.random(0, 360);
+                },
+                scale: function() {
+                    return anime.random(0.8, 1.2);
+                },
+                opacity: function() {
+                    return anime.random(0.1, 0.6);
+                },
+                duration: function() {
+                    return anime.random(3000, 5000);
+                },
+                easing: 'easeInOutSine',
+                direction: 'alternate',
+                loop: true
+            });
+
+            // Parallax effect on scroll
+            let ticking = false;
+            
+            function updateParallax() {
+                const scrolled = window.pageYOffset;
+                const parallaxElements = document.querySelectorAll('.floating-shape, .particle');
+                
+                parallaxElements.forEach((element, index) => {
+                    const speed = 0.1 + (index * 0.05);
+                    const yPos = -(scrolled * speed);
+                    element.style.transform = `translateY(${yPos}px)`;
+                });
+                
+                ticking = false;
+            }
+            
+            function requestTick() {
+                if (!ticking) {
+                    requestAnimationFrame(updateParallax);
+                    ticking = true;
+                }
+            }
+            
+            window.addEventListener('scroll', requestTick);
+
+            // Enhanced orbit animation with Anime.js
+            anime({
+                targets: '.orbit-container',
+                rotate: '1turn',
+                duration: function(el, i) {
+                    return 12000 + (i * 6000);
+                },
+                easing: 'linear',
+                loop: true
+            });
+
+            // Connection lines pulse effect
+            anime({
+                targets: '.line',
+                opacity: [0.3, 1, 0.3],
+                duration: 3000,
+                easing: 'easeInOutSine',
+                delay: anime.stagger(500),
+                loop: true
+            });
+
+            // Particle enhanced movement
+            anime({
+                targets: '.particle',
+                translateY: [
+                    {value: -20, duration: 1000},
+                    {value: 20, duration: 2000},
+                    {value: -20, duration: 1000}
+                ],
+                translateX: function() {
+                    return anime.random(-5, 5);
+                },
+                opacity: [0.3, 1, 0.3],
+                scale: [0.5, 1, 0.5],
+                duration: 4000,
+                easing: 'easeInOutSine',
+                delay: anime.stagger(200),
+                direction: 'alternate',
+                loop: true
+            });
+
+            // Advanced mouse parallax with depth layers
+            let mouseX = 0.5, mouseY = 0.5;
+            let isMouseMoving = false;
+            
+            document.addEventListener('mousemove', function(e) {
+                mouseX = e.clientX / window.innerWidth;
+                mouseY = e.clientY / window.innerHeight;
+                isMouseMoving = true;
+                
+                // Clear existing timeout
+                clearTimeout(window.mouseTimeout);
+                
+                // Immediate parallax for orb
+                anime({
+                    targets: '.main-orb',
+                    translateX: (mouseX - 0.5) * 30,
+                    translateY: (mouseY - 0.5) * 30,
+                    rotateY: (mouseX - 0.5) * 10,
+                    rotateX: (mouseY - 0.5) * -10,
+                    duration: 800,
+                    easing: 'easeOutCubic'
+                });
+                
+                // Layered parallax for floating shapes
+                anime({
+                    targets: '.floating-shape',
+                    translateX: function(el, i) {
+                        return (mouseX - 0.5) * (15 + i * 8);
+                    },
+                    translateY: function(el, i) {
+                        return (mouseY - 0.5) * (15 + i * 8);
+                    },
+                    duration: function(el, i) {
+                        return 1200 + (i * 200);
+                    },
+                    easing: 'easeOutCubic'
+                });
+                
+                // Subtle particle response
+                anime({
+                    targets: '.particle',
+                    translateX: function(el, i) {
+                        return (mouseX - 0.5) * (5 + i * 2);
+                    },
+                    duration: function(el, i) {
+                        return 2000 + (i * 100);
+                    },
+                    easing: 'easeOutCubic'
+                });
+                
+                // Title perspective effect
+                anime({
+                    targets: '.hero-title',
+                    rotateY: (mouseX - 0.5) * 5,
+                    rotateX: (mouseY - 0.5) * -3,
+                    duration: 600,
+                    easing: 'easeOutCubic'
+                });
+                
+                // Reset flag after delay
+                window.mouseTimeout = setTimeout(() => {
+                    isMouseMoving = false;
+                }, 100);
+            });
+            
+            // Return to center when mouse leaves
+            document.addEventListener('mouseleave', function() {
+                anime({
+                    targets: '.main-orb, .floating-shape, .particle, .hero-title',
+                    translateX: 0,
+                    translateY: 0,
+                    rotateX: 0,
+                    rotateY: 0,
+                    duration: 1500,
+                    easing: 'easeOutElastic(1, .8)'
+                });
+            });
+
+        });
+    </script>
+</body>
+</html>
